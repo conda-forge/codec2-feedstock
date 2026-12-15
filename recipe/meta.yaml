@@ -1,4 +1,4 @@
-{% set version = "1.2.0" %}
+{% set version = "1.3.0" %}
 
 package:
   name: codec2-split
@@ -6,13 +6,13 @@ package:
 
 source:
   url: https://github.com/drowe67/codec2/archive/refs/tags/{{ version }}.tar.gz
-  sha256: cbccae52b2c2ecc5d2757e407da567eb681241ff8dadce39d779a7219dbcf449
+  sha256: dce41072b0ae047c2037bdbeb5237e9ca7a7ac2738723a20f8f872f052123ff5
   patches:
     - 0001-Fix-CMake-include-of-GetPrerequisites.patch
     - 0002-Add-optional-installation-of-command-line-programs.patch
 
 build:
-  number: 3
+  number: 0
 
 requirements:
   build:
